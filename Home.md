@@ -4,4 +4,4 @@ Welcome to the EventRight wiki!
 
 # EventRight Design Documents
 + [Site Features](https://github.com/yin-andrew/EventRight/wiki/Features-List)
-+ [Schema]() 
++ [Schema](https://github.com/yin-andrew/EventRight/wiki/Schema) 
