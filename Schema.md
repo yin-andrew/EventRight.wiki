@@ -51,6 +51,7 @@
 | `event_id`    | integer   | not null, foreign key, indexed |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
 `user_id` references `user.id`  
 `event_id` references `event.id`
 
