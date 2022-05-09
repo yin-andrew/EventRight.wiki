@@ -104,12 +104,12 @@
         }
     },
     ui: {
-      loading: true/false,
-      modals: 'tickets',
+        loading: true/false,
+        modals: "tickets",
     },
     errors: {
-      session: ["Incorrect username/password"], ["Please enter a valid email"], ["Password must be a minimum of 6 characters"], 
-      eventForm: ["Title cannot be blank"], ["Description cannot be empty"]
+        session: ["Incorrect username/password"], ["Please enter a valid email"], ["Password must be a minimum of 6 characters"] 
+        eventForm: ["Title cannot be blank"], ["Description cannot be empty"]
     },
-    session: { currentUserId: 3 }
+    session: { currentUserId: 1 }
 }
