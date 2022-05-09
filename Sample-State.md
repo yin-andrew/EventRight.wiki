@@ -112,4 +112,4 @@
       eventForm: ["Title cannot be blank"], ["Description cannot be empty"]
     },
     session: { currentUserId: 3 }
-  }
+}
