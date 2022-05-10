@@ -6,3 +6,4 @@ Welcome to the EventRight wiki!
 + [Site Features](https://github.com/yin-andrew/EventRight/wiki/Features-List)
 + [Schema](https://github.com/yin-andrew/EventRight/wiki/Schema) 
 + [Sample State](https://github.com/yin-andrew/EventRight/wiki/Sample-State)
++ [Backend Routes](https://github.com/yin-andrew/EventRight/wiki/Backend-Routes)
