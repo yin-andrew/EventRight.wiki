@@ -22,7 +22,7 @@
 + `PATCH /api/events/:id` - update an event
 + `DELETE /api/events/:id` - remove an event
 
-### `registrations`
+### `registration`
 + `GET /api/users/:user_id/registrations` - display registered events for current user  
 + `POST /api/events/:event_id/registrations` - register for event  
 + `DELETE /api/registration/:id` - delete registration  
