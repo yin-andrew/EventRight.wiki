@@ -25,6 +25,7 @@
 | `end_date`    | date       | not null                       |
 | `start_time`  | time       | not null                       |
 | `end_time`    | time       | not null                       |
+| `capacity`    | integer    | not null                       |
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
