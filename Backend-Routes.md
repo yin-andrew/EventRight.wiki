@@ -8,8 +8,8 @@
 ### `users`
 + `POST /api/users` - sign up
 + `GET /api/users/:id` -show user
-+ `PATCH /api/users/:id` -update user
-+ `DELETE /api/users/:id` -delete user
++ `PATCH /api/users/:id` -update user information
++ `DELETE /api/users/:id` -delete user account
 
 ### `session`
 + `POST /api/session` - sign user in  
@@ -17,7 +17,7 @@
 
 ### `events`
 + `GET /api/events` - returns all events
-+ `GET /api/events/:id` - displays event
++ `GET /api/events/:id` - displays specific event
 + `POST /api/events` - creates new event
 + `PATCH /api/events/:id` - update an event
 + `DELETE /api/events/:id` - remove an event
