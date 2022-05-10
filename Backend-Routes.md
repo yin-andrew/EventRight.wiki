@@ -28,9 +28,9 @@
 + `DELETE /api/registration/:id` - delete registration  
 
 ### `bookmarks`
-* GET /api/users/:id/bookmarks - display bookmarked events for current user
-* POST /api/events/:event_id/bookmarks - bookmark an event  
-* DELETE /api/bookmarks/:id - delete a bookmarked event  
++ `GET /api/users/:id/bookmarks` - display bookmarked events for current user
++ `POST /api/events/:event_id/bookmarks` - bookmark an event  
++ `DELETE /api/bookmarks/:id` - delete a bookmarked event  
 
 
 
