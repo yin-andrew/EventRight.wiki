@@ -9,15 +9,14 @@
 
 ### 3. Events (05/18/22, 2 days)
 + Users can browse events on the home page
-+ Logged in users can create and share events
++ Logged in users can create events
 
 ### 4. Registration/Tickets (05/20/22, 2 days)
 + Logged in users can register for events and buy tickets
 + Logged in users can see a list of registered events
 
-### 5. Categories (05/22/22, 2 days)
-+ Users can browse events by category on the home page
-+ Logged in users can tag created events by category 
+### 5. Search (05/22/22, 2 days)
++ Users can search events by title or description
 
 ### 6. Bookmark Events (05/24/22, 2 days)
 + Logged in users can bookmark events and see list of bookmarked events
@@ -28,5 +27,5 @@
 ### Bonus: Google Maps Integration 
 + Users can search events by proximity and filter by location
 
-### Bonus: Search
-+ Users can search events using the search bar
+### Bonus: Categories
++ Users can filter events by categories
